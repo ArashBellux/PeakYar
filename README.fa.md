@@ -2,7 +2,7 @@
 
 # پیک‌یار
 
-[**دانلود**](https://github.com/arashbellux/PeakYar/releases/latest) · [English](README.md) · [گزارش مشکل](https://github.com/arashbellux/PeakYar/issues)
+[**دانلود**](https://github.com/arashbellux/PeakYar/raw/main/download/PeakYar.zip) · [English](README.md) · [گزارش مشکل](https://github.com/arashbellux/PeakYar/issues)
 
 <img src="docs/window-fa.png" width="720" alt="پنجرهٔ پیک‌یار">
 
@@ -33,7 +33,7 @@
 
 ## چطوری استفاده کنم
 
-۱. از صفحهٔ [دانلود](https://github.com/arashbellux/PeakYar/releases/latest) فایل رو بگیر و از حالت فشرده دربیار.
+۱. از [اینجا](https://github.com/arashbellux/PeakYar/raw/main/download/PeakYar.zip) فایل رو بگیر و از حالت فشرده دربیار.
 
 ۲. بازی رو ببند و پیک‌یار رو باز کن. خودش بازی رو پیدا می‌کنه. اگه پیدا نکرد، یه بار ازت می‌پرسه.
 
@@ -48,8 +48,14 @@
 - به اینترنت وصل نمی‌شه و تبلیغ و ردیابی نداره.
 - فقط یه فایل بازی رو تغییر می‌ده و کنارش نسخهٔ پشتیبان نگه می‌داره.
 - کل کد همین‌جاست و می‌تونی خودت بسازیش.
-- برنامه امضای دیجیتال نداره، پس ممکنه ویندوز یا آنتی‌ویروس هشدار بده. قبل از اجرا، کد SHA-256 فایلت رو با کد صفحهٔ دانلود مقایسه کن.
+- برنامه امضای دیجیتال نداره، پس ممکنه ویندوز یا آنتی‌ویروس هشدار بده. قبل از اجرا، کد SHA-256 فایلت رو با کد پایین مقایسه کن.
 - **تنها جای رسمی دانلود همین صفحه‌ست.**
+
+کد SHA-256 فایل برنامه:
+
+```
+fda0f88e78ecd2fc3478242146ee52af9e673311415d7f0575d6810da6d8a34a
+```
 
 ## حمایت
 

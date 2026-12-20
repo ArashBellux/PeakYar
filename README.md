@@ -4,7 +4,7 @@
 
 **A small helper for playing [PEAK](https://store.steampowered.com/app/3527290/PEAK/) your own way, in solo mode or in a room you host.**
 
-[**Download**](https://github.com/arashbellux/PeakYar/releases/latest) · [فارسی](README.fa.md) · [Report a problem](https://github.com/arashbellux/PeakYar/issues)
+[**Download**](https://github.com/arashbellux/PeakYar/raw/main/download/PeakYar.zip) · [فارسی](README.fa.md) · [Report a problem](https://github.com/arashbellux/PeakYar/issues)
 
 <img src="docs/window-en.png" width="720" alt="PeakYar window with switches for stamina, god mode, fly, third person, item panel, outfits and host mode, and a speed slider">
 
@@ -33,7 +33,7 @@ PeakYar does nothing in other people's rooms. It works in offline solo mode. If 
 
 ## How to use it
 
-1. Download `PeakYar.zip` from [Releases](https://github.com/arashbellux/PeakYar/releases/latest) and unzip it.
+1. Download [`PeakYar.zip`](https://github.com/arashbellux/PeakYar/raw/main/download/PeakYar.zip) and unzip it.
 2. Close PEAK and open `PeakYar.exe`. It looks for the game in your Steam libraries and in nearby folders. If it cannot find it, it asks you once.
 3. Choose your options and press **START GAME**.
 
@@ -46,8 +46,14 @@ After a game update, open PeakYar once more. Tested on PEAK 1.54.b and 3.0.0.
 - It makes no network connections. It has no account, ads or tracking.
 - It changes one game file, `Assembly-CSharp.dll`, keeps a backup beside it, and adds one file, `PeakYar.Mod.dll`.
 - All the source code is here, and you can [build it yourself](#build-it-yourself).
-- The exe is not signed, so Windows may show a SmartScreen warning. Some antivirus programs also dislike tools that change game files. Compare the SHA-256 of your download with the one on the release page before you run it.
+- The exe is not signed, so Windows may show a SmartScreen warning. Some antivirus programs also dislike tools that change game files. You can compare the SHA-256 of `PeakYar.exe` with the one below before you run it.
 - **This page is the only official place to download it.**
+
+SHA-256 of `PeakYar.exe` 2.5:
+
+```
+fda0f88e78ecd2fc3478242146ee52af9e673311415d7f0575d6810da6d8a34a
+```
 
 ## Build it yourself
 
