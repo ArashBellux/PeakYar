@@ -19,6 +19,8 @@
 <img src="docs/items.gif" width="49%" alt="پنل وسیله‌ها داخل بازی">
 </p>
 
+<p align="center"><a href="https://youtu.be/9F_6yUDnpqM"><img src="docs/video.jpg" width="70%" alt="ویدیوی معرفی پیک‌یار در یوتیوب"></a><br><a href="https://youtu.be/9F_6yUDnpqM">ویدیوی معرفی در یوتیوب</a></p>
+
 ## چی کار می‌کنه
 
 | گزینه | کلید توی بازی | توضیح |

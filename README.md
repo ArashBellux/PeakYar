@@ -17,6 +17,8 @@ I kept falling off the mountain and starting over, and I just wanted to see the 
 <img src="docs/items.gif" width="49%" alt="The Insert panel with every item, spawning a balloon and a lollipop">
 </p>
 
+<p align="center"><a href="https://youtu.be/9F_6yUDnpqM"><img src="docs/video.jpg" width="70%" alt="PeakYar trailer on YouTube: fly, 4x speed, god mode, free"></a><br><a href="https://youtu.be/9F_6yUDnpqM">Watch the trailer on YouTube</a></p>
+
 ## What it does
 
 | Option | Key in game | |
