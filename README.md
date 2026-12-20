@@ -1,8 +1,8 @@
 <div align="center">
 
-# PeakYar
+# PeakYar: PEAK Cheat Menu
 
-**A small helper for playing [PEAK](https://store.steampowered.com/app/3527290/PEAK/) your own way, in solo mode or in a room you host.**
+**Free cheat menu for [PEAK](https://store.steampowered.com/app/3527290/PEAK/): infinite stamina, god mode, fly, 4x speed and an item spawner. For solo mode or a room you host.**
 
 [**Download**](https://github.com/arashbellux/PeakYar/raw/main/download/PeakYar.zip) · [فارسی](README.fa.md) · [Report a problem](https://github.com/arashbellux/PeakYar/issues)
 
@@ -52,10 +52,10 @@ After a game update, open PeakYar once more. Tested on PEAK 1.54.b and 3.0.0.
 - The exe is not signed, so Windows may show a SmartScreen warning. Some antivirus programs also dislike tools that change game files. You can compare the SHA-256 of `PeakYar.exe` with the one below before you run it.
 - **This page is the only official place to download it.**
 
-SHA-256 of `PeakYar.exe` 2.5:
+SHA-256 of `PeakYar.exe` 2.6:
 
 ```
-fda0f88e78ecd2fc3478242146ee52af9e673311415d7f0575d6810da6d8a34a
+549b2d8606aac07d8abf1d0d7b21f56f80c8939ec192ab5c3841696e954eae11
 ```
 
 ## Support

@@ -14,8 +14,8 @@ using System.Windows.Forms;
 [assembly: AssemblyTitle("PeakYar")]
 [assembly: AssemblyProduct("PeakYar for PEAK")]
 [assembly: AssemblyCompany("arashbellux")]
-[assembly: AssemblyVersion("2.5.0.0")]
-[assembly: AssemblyFileVersion("2.5.0.0")]
+[assembly: AssemblyVersion("2.6.0.0")]
+[assembly: AssemblyFileVersion("2.6.0.0")]
 
 namespace PeakYar
 {
@@ -231,15 +231,19 @@ namespace PeakYar
         }
 
         // ---------- donation (shown at start, USDT on the TON network) ----------
-        const string Wallet = "UQAW-d23sLQkinLd7-Ns2AXUYVrBUZCGnIw9R5u3Qfddz-Hy";
+        // USDT on three networks; the QR codes in qr.txt are in the same order
+        static readonly string[] Nets = new string[] { "TRC20", "TON", "ERC20" }, Wallets = new string[] {
+            "TJ63xo38uMEerMA5TqUL5rPELPP7jQuX8i", "UQAW-d23sLQkinLd7-Ns2AXUYVrBUZCGnIw9R5u3Qfddz-Hy", "0x1E21308e980c47f59FFb2cc7633C05981c59fc8e" };
+        int net;
+        static Rectangle RNet(int i) { return new Rectangle(WGive.X + 26 + i * 136, WGive.Y + 80, 126, 36); }
         static readonly Rectangle WGive = new Rectangle(186, 34, 450, 566), RCopy = new Rectangle(212, 540, 190, 42), RGo = new Rectangle(420, 540, 190, 42),
             RGiveX = new Rectangle(WGive.Right - 33, WGive.Y + 6, 24, 24), RGive = new Rectangle(WMain.Right - 126, WMain.Y + 6, 116, 24);
         bool give = true, copied;
-        readonly string[] qr = System.Text.Encoding.ASCII.GetString(Program.Resource("qr.txt")).Split('\n');
+        readonly string[] qr = System.Text.Encoding.ASCII.GetString(Program.Resource("qr.txt")).Trim().Split('\n');
 
         void CopyWallet()
         {
-            try { Clipboard.SetDataObject(Wallet, true, 5, 80); copied = true; }
+            try { Clipboard.SetDataObject(Wallets[net], true, 5, 80); copied = true; }
             catch (ExternalException) { copied = false; }
             Invalidate();
         }
@@ -261,24 +265,33 @@ namespace PeakYar
             Cross(g, RGiveX, hover == 42 ? Orange : Lav);
             float mid = WGive.X + WGive.Width / 2f;
             Say2(g, new Text2("If you like PeakYar, you can support me", "اگه از پیک‌یار خوشت اومد، می‌تونی ازم حمایت کنی"), true, 22, Ink, new RectangleF(WGive.X, WGive.Y + 48, WGive.Width, 30), Mid);
-            Say2(g, new Text2("Send only USDT on the TON network", "فقط تتر USDT روی شبکهٔ TON بفرست"), true, 21, Color.FromArgb(200, 0, 110), new RectangleF(WGive.X, WGive.Y + 78, WGive.Width, 28), Mid);
-
-            int n = qr.Length, box = 280; float q = (float)Math.Floor((box - 8) * k / (n + 8)) / k, size = q * (n + 8);
-            float x = mid - size / 2f, y = WGive.Y + 116; x = (float)Math.Round(x * k) / k; y = (float)Math.Round(y * k) / k;
+            for (int i = 0; i < 3; i++)
+            {
+                Box(g, RNet(i), 8, i == net ? Blue : hover == 44 + i ? Color.FromArgb(255, 240, 252) : Color.White, i == net ? 0 : 3);
+                Write(g, Nets[i], false, true, 22, i == net ? Color.White : Ink, RNet(i), Mid, false);
+            }
+            string[] code = string.Join("\n", qr).Split(new string[] { "\n\n" }, StringSplitOptions.None)[net].Split('\n');
+            int n = code.Length, box = 264; float q = (float)Math.Floor((box - 8) * k / (n + 8)) / k, size = q * (n + 8);
+            float x = mid - size / 2f, y = WGive.Y + 128 + (256 - size) / 2f; x = (float)Math.Round(x * k) / k; y = (float)Math.Round(y * k) / k;
             Box(g, new RectangleF(x - 3, y - 3, size + 6, size + 6), 8, Color.White, 5);
             SmoothingMode old = g.SmoothingMode; g.SmoothingMode = SmoothingMode.None;
             for (int r = 0; r < n; r++)
                 for (int c = 0; c < n; c++)
-                    if (qr[r][c] == '1') g.FillRectangle(Brushes.Black, x + (c + 4) * q, y + (r + 4) * q, q, q);
+                    if (code[r][c] == '1') g.FillRectangle(Brushes.Black, x + (c + 4) * q, y + (r + 4) * q, q, q);
             g.SmoothingMode = old;
 
+            Text2 only = net == 0 ? new Text2("Send only USDT on the TRC20 network", "فقط تتر USDT روی شبکهٔ TRC20 بفرست")
+                : net == 1 ? new Text2("Send only USDT on the TON network", "فقط تتر USDT روی شبکهٔ TON بفرست")
+                : new Text2("Send only USDT on the ERC20 network", "فقط تتر USDT روی شبکهٔ ERC20 بفرست");
+            Say2(g, only, true, 21, Color.FromArgb(200, 0, 110), new RectangleF(WGive.X, WGive.Y + 396, WGive.Width, 28), Mid);
             Box(g, new RectangleF(WGive.X + 26, WGive.Y + 426, WGive.Width - 52, 62), 8, Color.White, 0);
             using (Font f = new Font("Consolas", 20, FontStyle.Bold, GraphicsUnit.Pixel))
             using (SolidBrush b = new SolidBrush(Ink)) using (StringFormat sf = new StringFormat(StringFormatFlags.NoWrap))
             {
                 sf.Alignment = Mid; sf.LineAlignment = Mid;
-                g.DrawString(Wallet.Substring(0, 24), f, b, new RectangleF(WGive.X, WGive.Y + 430, WGive.Width, 28), sf);
-                g.DrawString(Wallet.Substring(24), f, b, new RectangleF(WGive.X, WGive.Y + 456, WGive.Width, 28), sf);
+                string w = Wallets[net]; int cut = w.Length > 34 ? (w.Length + 1) / 2 : w.Length;
+                g.DrawString(w.Substring(0, cut), f, b, new RectangleF(WGive.X, WGive.Y + (cut < w.Length ? 430 : 443), WGive.Width, 28), sf);
+                if (cut < w.Length) g.DrawString(w.Substring(cut), f, b, new RectangleF(WGive.X, WGive.Y + 456, WGive.Width, 28), sf);
             }
             Box(g, RCopy, 8, copied ? Orange : Teal, 3); Say2(g, copied ? new Text2("COPIED!", "کپی شد") : new Text2("COPY ADDRESS", "کپی آدرس"), true, 23, copied ? Ink : Color.White, RCopy, Mid);
             Box(g, RGo, 8, hover == 41 ? Pink : Color.White, 3); Say2(g, new Text2("CONTINUE", "ادامه"), true, 23, Ink, RGo, Mid);
@@ -589,7 +602,7 @@ namespace PeakYar
         int Hit(Point p)
         {
             Point q = new Point((int)(p.X / k), (int)(p.Y / k));
-            if (give) return RCopy.Contains(q) ? 40 : RGo.Contains(q) ? 41 : RGiveX.Contains(q) ? 42 : -1;
+            if (give) return RCopy.Contains(q) ? 40 : RGo.Contains(q) ? 41 : RGiveX.Contains(q) ? 42 : RNet(0).Contains(q) ? 44 : RNet(1).Contains(q) ? 45 : RNet(2).Contains(q) ? 46 : -1;
             if (runPage) return RRun.Contains(q) ? 50 : RLater.Contains(q) ? 51 : -1;
             if (waiting != null && RStart.Contains(q)) return 52;
             if (waiting == null && CanStart && mood != 2 && RStart.Contains(q)) return 50;
@@ -613,7 +626,7 @@ namespace PeakYar
             if (h < 0) { try { ReleaseCapture(); SendMessage(Handle, 0xA1, (IntPtr)2, IntPtr.Zero); } catch { } return; } // drag the window
             if (h >= 31 || h == 12) Tick(h != 41 && h != 42 && h != 51);
             if (h == 50) StartGame(); else if (h == 52) CloseGame(); else if (h == 51) { runPage = false; hover = -1; Invalidate(); }
-            else if (h == 40) CopyWallet(); else if (h == 41 || h == 42) { give = false; hover = -1; Invalidate(); } else if (h == 43) { give = true; copied = false; hover = -1; Invalidate(); }
+            else if (h == 40) CopyWallet(); else if (h >= 44 && h <= 46) { net = h - 44; copied = false; Invalidate(); } else if (h == 41 || h == 42) { give = false; hover = -1; Invalidate(); } else if (h == 43) { give = true; copied = false; hover = -1; Invalidate(); }
             else if (h == 30) Close(); else if (h == 31) WindowState = FormWindowState.Minimized;
             else if (h == 12) { Sync(); fa = !fa; try { Save(); } catch (IOException) { } anim.Start(); Invalidate(); }
             else if (h == 10) All(); else if (h == 11) { Tick(false); Undo(); } else if (h > 20) SetSpeed(h - 20); else Toggle(h);
