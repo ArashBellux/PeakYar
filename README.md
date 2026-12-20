@@ -27,10 +27,6 @@ I kept falling off the mountain and starting over, and I just wanted to see the 
 
 English and Persian, switchable at any time.
 
-## Fair play
-
-PeakYar does nothing in other people's rooms. It works in offline solo mode. If you switch on **When I am the host**, it also works in a room that you created and still host. There is no way to turn it on as a guest, and changes that add one will not be accepted here. Tell your friends before you use it in your room.
-
 ## How to use it
 
 1. Download [`PeakYar.zip`](https://github.com/arashbellux/PeakYar/raw/main/download/PeakYar.zip) and unzip it.
@@ -85,11 +81,13 @@ The result is `build/PeakYar.exe`.
 
 ## Support
 
-PeakYar is free. If it helped you reach the top, the **DONATE** button in the app shows my USDT (TON) address. I will never message you first to ask for money.
+PeakYar is free. If it helped you reach the top, you can support me. Click the card to copy the address. I will never message you first to ask for money.
+
+<a href="https://arashbellux.github.io/ArashBellux/"><img src="docs/donate.svg" width="100%" alt="Support me with USDT on the TON network. Open the page to copy the address."></a>
 
 ## Credits
 
-Made by [arashbellux](https://github.com/arashbellux) (Telegram: [@TheAr4sh](https://t.me/TheAr4sh)), with help from Claude.
+Made by [arashbellux](https://github.com/arashbellux) (Telegram: [@TheAr4sh](https://t.me/TheAr4sh)).
 Uses [Mono.Cecil](https://github.com/jbevain/cecil) (MIT) and the [Handjet](https://github.com/rosettatype/Handjet) font (SIL OFL). Their licences are in [`licenses`](licenses).
 
 PeakYar is an unofficial fan project. It is not made or endorsed by the developers or publishers of PEAK, and it contains none of the game's files. Use it at your own risk.
