@@ -27,6 +27,13 @@ I kept falling off the mountain and starting over, and I just wanted to see the 
 
 English and Persian, switchable at any time.
 
+<details>
+<summary>The Insert panel (preview with placeholder icons, the game shows the real ones)</summary>
+
+<img src="docs/panel.png" width="720" alt="Panel with options on the left and a searchable grid of items on the right">
+
+</details>
+
 ## How to use it
 
 1. Download [`PeakYar.zip`](https://github.com/arashbellux/PeakYar/raw/main/download/PeakYar.zip) and unzip it.
@@ -41,7 +48,7 @@ After a game update, open PeakYar once more. Tested on PEAK 1.54.b and 3.0.0.
 
 - It makes no network connections. It has no account, ads or tracking.
 - It changes one game file, `Assembly-CSharp.dll`, keeps a backup beside it, and adds one file, `PeakYar.Mod.dll`.
-- All the source code is here, and you can [build it yourself](#build-it-yourself).
+- All the source code is here.
 - The exe is not signed, so Windows may show a SmartScreen warning. Some antivirus programs also dislike tools that change game files. You can compare the SHA-256 of `PeakYar.exe` with the one below before you run it.
 - **This page is the only official place to download it.**
 
@@ -51,39 +58,11 @@ SHA-256 of `PeakYar.exe` 2.5:
 fda0f88e78ecd2fc3478242146ee52af9e673311415d7f0575d6810da6d8a34a
 ```
 
-## Build it yourself
-
-You need your own copy of PEAK. Its files are only read while building, and none of them are in this repository.
-
-On Linux, or on Windows with WSL:
-
-```bash
-sudo apt install mono-mcs mono-runtime curl unzip python3-pip
-pip install fonttools uharfbuzz shapely pillow
-bash build.sh "/path/to/PEAK/PEAK_Data/Managed"
-```
-
-The result is `build/PeakYar.exe`.
-
-| File | What is in it |
-|---|---|
-| `src/App.cs` | The window |
-| `src/Patcher.cs` | Adds PeakYar to the game, and restores it |
-| `src/Mod.cs` | The part that runs inside the game |
-| `src/Panel.cs` | The `Insert` panel |
-
-<details>
-<summary>The Insert panel (preview with placeholder icons, the game shows the real ones)</summary>
-
-<img src="docs/panel.png" width="720" alt="Panel with options on the left and a searchable grid of items on the right">
-
-</details>
-
 ## Support
 
-PeakYar is free. If it helped you reach the top, you can support me. Click the card to copy the address. I will never message you first to ask for money.
+PeakYar is free. If it helped you reach the top, you can support me. Click the card, choose the network and copy the address. I will never message you first to ask for money.
 
-<a href="https://arashbellux.github.io/ArashBellux/"><img src="docs/donate.svg" width="100%" alt="Support me with USDT on the TON network. Open the page to copy the address."></a>
+<a href="https://arashbellux.github.io/ArashBellux/"><img src="docs/donate.svg" width="100%" alt="Support me with USDT on TRC20, TON or ERC20. Open the page to copy an address."></a>
 
 ## Credits
 
