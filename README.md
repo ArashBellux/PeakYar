@@ -12,6 +12,11 @@
 
 I kept falling off the mountain and starting over, and I just wanted to see the ending once. So this exists.
 
+<p align="center">
+<img src="docs/fly.gif" width="49%" alt="Flying from the beach to the top of the first mountain">
+<img src="docs/items.gif" width="49%" alt="The Insert panel with every item, spawning a balloon and a lollipop">
+</p>
+
 ## What it does
 
 | Option | Key in game | |
@@ -26,13 +31,6 @@ I kept falling off the mountain and starting over, and I just wanted to see the 
 | When I am the host | | Also works online, but only in a room **you** created |
 
 English and Persian, switchable at any time.
-
-<details>
-<summary>The Insert panel (preview with placeholder icons, the game shows the real ones)</summary>
-
-<img src="docs/panel.png" width="720" alt="Panel with options on the left and a searchable grid of items on the right">
-
-</details>
 
 ## How to use it
 
