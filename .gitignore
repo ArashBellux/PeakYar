@@ -2,7 +2,6 @@
 build/
 __pycache__/
 *.zip
-!download/PeakYar.zip
 
 # never commit game files, backups or keys
 *.dll

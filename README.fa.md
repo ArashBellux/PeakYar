@@ -2,7 +2,7 @@
 
 # پیک‌یار، چیت بازی PEAK
 
-[**دانلود**](https://github.com/arashbellux/PeakYar/raw/main/download/PeakYar.zip) · [English](README.md) · [گزارش مشکل](https://github.com/arashbellux/PeakYar/issues)
+[**دانلود**](https://github.com/arashbellux/PeakYar/releases/latest/download/PeakYar.zip) · [English](README.md) · [گزارش مشکل](https://github.com/arashbellux/PeakYar/issues)
 
 <img src="docs/window-fa.png" width="720" alt="پنجرهٔ پیک‌یار">
 
@@ -29,7 +29,7 @@
 
 ## چطوری استفاده کنم
 
-۱. از [اینجا](https://github.com/arashbellux/PeakYar/raw/main/download/PeakYar.zip) فایل رو بگیر و از حالت فشرده دربیار.
+۱. از [اینجا](https://github.com/arashbellux/PeakYar/releases/latest/download/PeakYar.zip) فایل رو بگیر و از حالت فشرده دربیار.
 
 ۲. بازی رو ببند و پیک‌یار رو باز کن. خودش بازی رو پیدا می‌کنه. اگه پیدا نکرد، یه بار ازت می‌پرسه.
 

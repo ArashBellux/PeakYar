@@ -4,7 +4,7 @@
 
 **Free cheat menu for [PEAK](https://store.steampowered.com/app/3527290/PEAK/): infinite stamina, god mode, fly, 4x speed and an item spawner. For solo mode or a room you host.**
 
-[**Download**](https://github.com/arashbellux/PeakYar/raw/main/download/PeakYar.zip) · [فارسی](README.fa.md) · [Report a problem](https://github.com/arashbellux/PeakYar/issues)
+[**Download**](https://github.com/arashbellux/PeakYar/releases/latest/download/PeakYar.zip) · [فارسی](README.fa.md) · [Report a problem](https://github.com/arashbellux/PeakYar/issues)
 
 <img src="docs/window-en.png" width="720" alt="PeakYar window with switches for stamina, god mode, fly, third person, item panel, outfits and host mode, and a speed slider">
 
@@ -36,7 +36,7 @@ English and Persian, switchable at any time.
 
 ## How to use it
 
-1. Download [`PeakYar.zip`](https://github.com/arashbellux/PeakYar/raw/main/download/PeakYar.zip) and unzip it.
+1. Download [`PeakYar.zip`](https://github.com/arashbellux/PeakYar/releases/latest/download/PeakYar.zip) and unzip it.
 2. Close PEAK and open `PeakYar.exe`. It looks for the game in your Steam libraries and in nearby folders. If it cannot find it, it asks you once.
 3. Choose your options and press **START GAME**.
 
