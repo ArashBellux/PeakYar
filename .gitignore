@@ -1,0 +1,13 @@
+# build output
+build/
+__pycache__/
+*.zip
+
+# never commit game files, backups or keys
+*.dll
+*.exe
+*.original
+*.pdb
+.env
+*.key
+*.pem

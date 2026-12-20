@@ -1,0 +1,21 @@
+# key: (English, Persian, bold, size)
+L={
+ 'stamina':("INFINITE STAMINA","استامینای بی‌نهایت",1,25),
+ 'god':("GOD MODE","گاد مود",1,25),
+ 'fly':("FLY MODE","پرواز",1,25),
+ 'third':("THIRD PERSON","دید سوم شخص",1,25),
+ 'items':("ITEM PANEL","پنل وسیله‌ها",1,25),
+ 'unlock':("ALL OUTFITS + HATS","همهٔ لباس‌ها و کلاه‌ها",1,25),
+ 'host':("WHEN I AM THE HOST","وقتی خودم هاستم",1,25),
+ 'speed':("SPEED","سرعت",1,25),
+ 'options':("OPTIONS","گزینه‌ها",1,34),
+ 'list':("ITEMS","وسیله‌ها",1,34),
+ 'search':("Search in English","جستجو به انگلیسی",0,24),
+ 'hand':("GOES TO: MY HAND","بیاد توی دستم",1,23),
+ 'front':("GOES TO: IN FRONT OF ME","بیاد جلوم",1,23),
+ 'hint':("Click an item to spawn it, Insert: close","روی هر وسیله بزن تا ظاهر بشه، با همون کلید بسته می‌شه",0,22),
+ 'none':("Nothing found","چیزی پیدا نشد",1,26),
+ 'off':("The item panel is switched off","پنل وسیله‌ها خاموشه",1,26),
+ 'needhost':("Online: first turn on WHEN I AM THE HOST","آنلاینی، اول گزینهٔ وقتی خودم هاستم رو روشن کن",1,26),
+ 'lang':("فارسی","EN",1,24),
+}
