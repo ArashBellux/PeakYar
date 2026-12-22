@@ -6,6 +6,8 @@
 
 [**Download**](https://github.com/arashbellux/PeakYar/releases/latest/download/PeakYar.zip) · [فارسی](README.fa.md) · [Report a problem](https://github.com/arashbellux/PeakYar/issues)
 
+> PeakYar is proprietary. You're free to download and use it, but copying, editing, reverse-engineering or re-uploading it is not allowed.
+
 <img src="docs/window-en.png" width="720" alt="PeakYar window with switches for stamina, god mode, fly, third person, item panel, outfits and host mode, and a speed slider">
 
 </div>
@@ -48,7 +50,7 @@ After a game update, open PeakYar once more. Tested on PEAK 1.54.b and 3.0.0.
 
 - It makes no network connections. It has no account, ads or tracking.
 - It changes one game file, `Assembly-CSharp.dll`, keeps a backup beside it, and adds one file, `PeakYar.Mod.dll`.
-- All the source code is here.
+- The program is closed-source; copying or editing it is not allowed.
 - The exe is not signed, so Windows may show a SmartScreen warning. Some antivirus programs also dislike tools that change game files. You can compare the SHA-256 of `PeakYar.exe` with the one below before you run it.
 - **This page is the only official place to download it.**
 
@@ -71,4 +73,4 @@ Uses [Mono.Cecil](https://github.com/jbevain/cecil) (MIT) and the [Handjet](http
 
 PeakYar is an unofficial fan project. It is not made or endorsed by the developers or publishers of PEAK, and it contains none of the game's files. Use it at your own risk.
 
-Code: [MIT](LICENSE)
+© 2026 arashbellux — All rights reserved. See [LICENSE](LICENSE). Copying, editing or re-uploading PeakYar (by any person or any automated/AI tool) is not permitted.
