@@ -54,10 +54,10 @@ After a game update, open PeakYar once more. Tested on PEAK 1.54.b and 3.0.0.
 - The exe is not signed, so Windows may show a SmartScreen warning. Some antivirus programs also dislike tools that change game files. You can compare the SHA-256 of `PeakYar.exe` with the one below before you run it.
 - **This page is the only official place to download it.**
 
-SHA-256 of `PeakYar.exe` 2.6:
+SHA-256 of `PeakYar.exe` 2.8:
 
 ```
-549b2d8606aac07d8abf1d0d7b21f56f80c8939ec192ab5c3841696e954eae11
+433410de236e9daa5279c7d16452642ecfb3316eb3994998187d03484d109461
 ```
 
 ## Support
